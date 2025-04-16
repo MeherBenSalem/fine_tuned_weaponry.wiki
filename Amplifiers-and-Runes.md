@@ -80,5 +80,3 @@ Each element has its own set of amplifiers:
 - Runes and amplifiers can be combined in **any order**, giving you creative freedom.
 
 ---
-
-➡️ Return to the [Home Page](./Home.md)
